@@ -268,7 +268,7 @@ end
 		local num = select("#", ...);
 		num = num - num % 1.0;
 		for index = 1, num do
-			if select(index * 3 - 1) == channel then
+			if select(index * 3 - 1, ...) == channel then
 				return true;
 			end
 		end

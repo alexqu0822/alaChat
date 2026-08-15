@@ -348,7 +348,7 @@ end
 			index = index + 1;
 			px = px + 1;
 			if px >= 11 then
-			px = 1;
+				px = 1;
 				py = py + 1;
 			end
 		end

@@ -107,7 +107,7 @@ function __private:AddMessageFilter(Type, which, Func)
 			end
 			ChatFrame_AddMessageEventFilter(Type, Func);
 			FilterFunc[which] = Func;
-			for j = POS, _FilterKeyNum do
+			for j = POS + 1, _FilterKeyNum do
 				local Func2 = FilterFunc[_FilterKeyList[j]];
 				if Func2 ~= nil then
 					ChatFrame_AddMessageEventFilter(Type, Func2);
