@@ -124,6 +124,7 @@ end
 		if _isBCC or _isWLK then
 			method = {
 				tank = function(prefix, suffix)
+					local ilv = GetItemLevel();
 					local class, file = UnitClass('player');
 					local health = UnitHealthMax('player');
 					local mana = UnitPowerMax('player', 0);

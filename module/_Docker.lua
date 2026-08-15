@@ -106,6 +106,7 @@ end
 				Docker.__anim = nil;
 			end
 		else
+			local F = GetMouseFocus();
 			if F == Docker or _T_Pins[F] ~= nil then
 				Docker:SetAlpha(_db.alpha);
 			else
@@ -204,7 +205,7 @@ end
 			if F == Docker or _T_Pins[F] ~= nil then
 				if Docker.__alpha - _db.alpha > 0.01 then
 					Docker:SetScript("OnUpdate", DockerOnUpdate);
-					Docker.__anim = "fadeind";
+					Docker.__anim = "fadein";
 				else
 					Docker:SetAlpha(_db.alpha);
 					Docker:SetScript("OnUpdate", nil);
@@ -531,6 +532,7 @@ end
 		end
 	end
 	function Docker:DelThemeMethod(which)
+		local method = _T_ThemeMethod[which];
 		_T_ThemeMethod:__del(which);
 		for Pin, order in next, _T_Pins do
 			xpcall(method, geterrorhandler(), "__sub", Pin, Pin.__theme);

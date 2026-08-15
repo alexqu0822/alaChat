@@ -22,7 +22,7 @@ local __misc = {  };
 local _db = {  };
 
 local _tLineCache = {  };
-local _tHistory = {  };_G._tHistory = _tHistory
+local _tHistory = {  };
 local _nHistory = 0;
 local _pHistory = 0;
 
